@@ -1,0 +1,317 @@
+/* ================= HERO ================= */
+
+.ohero{
+    background:#fff0f0;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.ohero h1{
+    color:#c31212;
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:40px;
+    line-height:1;
+    letter-spacing:0;
+}
+
+.ohero p{
+    font-size:20px;
+    color:#222;
+    max-width:1200px;
+    margin:auto;
+    letter-spacing:0;
+    line-height:1.2;
+}
+
+/* ================= HIP BONE SECTION ================= */
+.hip-bone-section{
+    width:1440px;
+    margin:0 auto;
+    padding:47px 85px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    background:#ffffff;
+}
+
+/* LEFT SIDE IMAGE */
+
+.hip-image{
+    width:599px;
+    height:345px;
+}
+
+.hip-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+}
+
+/* RIGHT SIDE CONTENT */
+
+.hip-content{
+    width:554px;
+    margin-top:5px;
+}
+
+.hip-content h2{
+    width:474px;
+    font-weight:700;
+    font-size:32px;
+    line-height:40px;
+ 
+    color:#000;
+    margin-bottom:15px;
+}
+
+.hip-content .subtitle{
+    font-weight:400;
+    font-size:20px;
+    line-height:40px;
+ 
+    margin-bottom:10px;
+}
+
+.hip-content ul{
+    padding-left:20px;
+}
+
+.hip-content ul li{
+   
+    font-weight:400;
+    font-size:16px;
+    line-height:33px;
+  
+}
+
+/* ================= DONATE SECTION ================= */
+.donate-section{
+    width:1440px;
+    height:315px;
+    margin:0 auto;
+    background:#FFF0F0;
+    text-align:center;
+    padding-top:38px;
+}
+
+.donate-section h2{
+    
+    font-weight:700;
+    font-size:32px;
+    line-height:33px;
+   
+    color:#000;
+    margin-bottom:35px;
+}
+
+.donate-section p{
+    width:1008px;
+    margin:0 auto 8px;
+    
+    font-weight:400;
+    font-size:16px;
+    line-height:33px;
+    text-align:center; 
+    color:#000;
+}
+
+.donate-section a{
+    color:#000;
+    font-weight:500;
+    text-decoration:underline;
+}
+
+/* ================= ORGAN DONOR SECTION ================= */
+
+.organ-donor-section{
+    width:1440px;
+    margin:0 auto;
+    padding:48px 91px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    background:#ffffff;
+    gap:30px;
+}
+
+/* LEFT SIDE */
+
+.organ-content{
+    width:689px;
+    flex-shrink:0;
+}
+
+.organ-content h2{
+    
+    flex-shrink:0;
+    font-weight:700;
+    font-size:32px;
+    line-height:44px;
+    color:#000000;
+    margin-bottom:30px;
+}
+
+.organ-content p{
+    font-family:'Roboto',sans-serif;
+    font-weight:400;
+    font-size:20px;
+    line-height:32px;
+    color:#000000;
+    margin-bottom:22px;
+}
+
+/* RIGHT SIDE */
+
+.organ-image{
+    width:579px;
+    height:386px;
+    margin-top:90px;
+}
+
+.organ-image img{
+    width:579px;
+    height:386px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+}
+
+/* ================= FAQ ================= */
+
+.faq{
+    background:#fff0f0;
+    padding:70px 50px;
+   
+}
+
+.faq h2{
+    margin-top: -10px;
+    text-align:center;
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.faq-item h3{
+    color:#c31212;
+    font-size:20px;
+    letter-spacing: 0;
+    margin-bottom:25px;
+}
+
+.faq-item p{
+    font-size:16px;
+    font-weight:400;
+    letter-spacing:0;
+    line-height:1.5;
+    margin-bottom:15px;
+}
+
+.faq > h3{
+    color:#c31212;
+    margin-top:30px;
+    font-size:20px;
+}
+
+/* ================= BOOKING ================= */
+
+.booking{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    padding:80px;
+}
+
+.book-left{
+    width:45%;
+}
+
+.book-left h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.book-left p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+.booking-search-box{
+    display:flex;
+    align-items:center;
+    position:relative;
+}
+
+.booking-search-box input{
+    width:356px;
+    height:54px;
+    border:1px solid #000;
+    background:#D9D9D9;
+    padding-left:15px;
+    padding-right:55px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.booking-search-box button{
+    width:197px;
+    height:54px;
+    background:#BE1010;
+    color:#fff;
+    border:1px solid #000;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.address-icon{
+    position:absolute;
+    width:32px;
+    height:32px;
+    left:310px;
+    top:11px;
+    object-fit:contain;
+}
+
+.eligibility,
+.portal{
+    width:25%;
+}
+
+.eligibility h3,
+.portal h3{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.eligibility p,
+.portal p{
+    font-size:16px;
+    line-height:1.5;
+    margin-bottom:25px;
+}
+
+.eligibility a,
+.portal a{
+    text-decoration:none;
+    color:#000;
+    font-weight:600;
+    font-size:18px;
+}
+
+.arrow-link{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:#000;
+    font-size:16px;
+    font-weight:600;
+}
+
+.arrow-link img{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+}

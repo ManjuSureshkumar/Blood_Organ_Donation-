@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Donation</title>
+
+  <link rel="stylesheet" href="index.css" >
+  <link rel="stylesheet" href="register.css" >
+
+</head>
+
+<body>
+
+ <!-- NAVBAR -->
+<div class="container">
+  <div class="nav">
+
+    <div class="nav-left">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking for Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+
+    </div>
+
+    <div class="nav-right">
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button class="search-btn">
+            <img src="images/search.png" alt="Search">
+        </button>
+    </div>
+
+    <button class="profile-btn" onclick="window.location.href='login.html'">
+        <img src="images/profile.png" alt="Profile">
+    </button>
+
+</div>
+
+</div>
+
+
+<div class="profile-container">
+
+    <div class="login-card">
+
+        <h2>Donor Login</h2>
+        <hr>
+
+        <div class="login-content">
+
+            <!-- Left Side -->
+            <div class="otp-box">
+
+                <label>Enter Mobile No. :</label>
+
+                <div class="otp-row">
+                    <input type="text" id="mobile" placeholder="Enter Mobile No">
+
+                    <button class="otp-btn" onclick="generateOTP()">
+                        Generate OTP
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="register-section">
+
+                <h3>Register Now</h3>
+
+                <ul>
+                    <li>✔ View/Add Your Donations</li>
+                    <li>✔ Update Your Profile</li>
+                    <li>✔ Manage Your Account</li>
+                </ul>
+
+                <button class="register-btn"
+                    onclick="window.location.href='reg1.html'">
+                    Register Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+      <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Looking For Blood</a>
+            <a href="#">Blood Availability</a>
+            <a href="#">Blood Bank Directory</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+            <h3>Services</h3>
+
+            <a href="#">Want To Donate Blood</a>
+            <a href="#">Blood Donation Camps</a>
+            <a href="#">Donor Login</a>
+            <a href="#">About Blood Donation</a>
+            <a href="#">Register VBD Camp</a>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-box">
+            <h3>Other Links</h3>
+
+            <a href="#">Blood Bank Login</a>
+            <a href="#">Add Your Blood Bank</a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-box contact-box">
+
+            <h3>Contact Info</h3>
+
+            <div class="contact-item">
+                <img src="images/location.png" alt="">
+                <p>
+                    8-2-686/DR/9, Banjara Hills,
+                    Hyderabad, Telangana 500034
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/phone.png" alt="">
+                <p>+91-869-011-0011</p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/mail.png" alt="">
+                <p>bookingorgans@gmail.com</p>
+            </div>
+
+        </div>
+
+   </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        <p class="copyright">
+            © 2008–2025 Organs Booking Service. All Rights Reserved
+        </p>
+
+        <div class="social-icons">
+            <img src="images/insta.png" alt="">
+            <img src="images/twitter.png" alt="">
+            <img src="images/x.png" alt="">
+            <img src="images/fb.png" alt="">
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script>
+function generateOTP() {
+
+    let mobile = document.getElementById("mobile").value.trim();
+
+    if (mobile === "") {
+        alert("Please enter mobile number");
+        return;
+    }
+
+    if (!/^[0-9]{10}$/.test(mobile)) {
+        alert("Please enter a valid 10-digit mobile number");
+        return;
+    }
+
+    let otp = Math.floor(100000 + Math.random() * 900000);
+
+    alert("Your OTP is: " + otp);
+}
+</script>
+</body>
+</html>

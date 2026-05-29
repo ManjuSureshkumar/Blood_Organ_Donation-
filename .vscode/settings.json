@@ -1,0 +1,12 @@
+{
+    "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+    "python.analysis.supportAllPythonDocuments": true,
+    "editor.quickSuggestionsDelay": 0,
+    "editor.suggest.snippetsPreventQuickSuggestions": true,
+    "terminal.integrated.suggest.quickSuggestions": {
+        "commands": "on",
+        "arguments": "on",
+        "unknown": "on"
+    },
+    "emmet.useInlineCompletions": true
+}

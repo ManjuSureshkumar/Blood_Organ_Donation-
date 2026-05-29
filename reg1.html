@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Donation</title>
+
+  <link rel="stylesheet" href="index.css" >
+  <link  rel="stylesheet" href="reg1.css" >
+
+</head>
+
+<body>
+
+ <!-- NAVBAR -->
+<div class="container">
+  <div class="nav">
+
+    <div class="nav-left">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking for Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+
+    </div>
+
+    <div class="nav-right">
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button class="search-btn">
+            <img src="images/search.png" alt="Search">
+        </button>
+    </div>
+
+    <button class="profile-btn" onclick="window.location.href='login.html'">
+        <img src="images/profile.png" alt="Profile">
+    </button>
+
+</div>
+
+</div>
+
+
+<div class="signup-container">
+
+    <div class="signup-header">
+        <h1>Donor Signup</h1>
+    </div>
+
+    <div class="form-container">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Name* :</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="form-group">
+                <label>Age* :</label>
+                <input type="number" id="age">
+            </div>
+
+            <div class="form-group">
+                <label>Gender* :</label>
+                <input type="text" id="gender">
+            </div>
+
+            <div class="form-group">
+                <label>Father Name* :</label>
+                <input type="text" id="father">
+            </div>
+
+            <div class="form-group">
+                <label>Mobile* :</label>
+                <input type="tel" id="mobile">
+            </div>
+
+            <div class="form-group">
+                <label>Email :</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label>State :</label>
+                <input type="text" id="state">
+            </div>
+
+            <div class="form-group">
+                <label>District* :</label>
+                <input type="text" id="district">
+            </div>
+
+            <div class="form-group">
+                <label>Address* :</label>
+                <input type="text" id="address">
+            </div>
+
+            <div class="form-group">
+                <label>Pin-Code* :</label>
+                <input type="text" id="pincode">
+            </div>
+
+        </div>
+
+        <div class="captcha-section">
+
+            <div class="captcha-text" id="captchaText">
+                AsWQr6g
+            </div>
+
+            <input
+                type="text"
+                id="captchaInput"
+                placeholder="captcha">
+
+            <button type="button" onclick="validateForm()">
+                Sign Up
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+      <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Looking For Blood</a>
+            <a href="#">Blood Availability</a>
+            <a href="#">Blood Bank Directory</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+            <h3>Services</h3>
+
+            <a href="#">Want To Donate Blood</a>
+            <a href="#">Blood Donation Camps</a>
+            <a href="#">Donor Login</a>
+            <a href="#">About Blood Donation</a>
+            <a href="#">Register VBD Camp</a>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-box">
+            <h3>Other Links</h3>
+
+            <a href="#">Blood Bank Login</a>
+            <a href="#">Add Your Blood Bank</a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-box contact-box">
+
+            <h3>Contact Info</h3>
+
+            <div class="contact-item">
+                <img src="images/location.png" alt="">
+                <p>
+                    8-2-686/DR/9, Banjara Hills,
+                    Hyderabad, Telangana 500034
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/phone.png" alt="">
+                <p>+91-869-011-0011</p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/mail.png" alt="">
+                <p>bookingorgans@gmail.com</p>
+            </div>
+
+        </div>
+
+   </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        <p class="copyright">
+            © 2008–2025 Organs Booking Service. All Rights Reserved
+        </p>
+
+        <div class="social-icons">
+            <img src="images/insta.png" alt="">
+            <img src="images/twitter.png" alt="">
+            <img src="images/x.png" alt="">
+            <img src="images/fb.png" alt="">
+        </div>
+
+    </div>
+
+</footer>
+</div>
+<script>
+    function validateForm(){
+
+    let name = document.getElementById("name").value.trim();
+    let age = document.getElementById("age").value.trim();
+    let mobile = document.getElementById("mobile").value.trim();
+
+    let captcha =
+        document.getElementById("captchaInput").value.trim();
+
+    let originalCaptcha =
+        document.getElementById("captchaText").innerText.trim();
+
+    if(name === ""){
+        alert("Please enter your name");
+        return;
+    }
+
+    if(age === ""){
+        alert("Please enter your age");
+        return;
+    }
+
+    if(!/^[0-9]{10}$/.test(mobile)){
+        alert("Enter a valid 10-digit mobile number");
+        return;
+    }
+
+    if(captcha !== originalCaptcha){
+        alert("Invalid captcha");
+        return;
+    }
+
+    alert("Registration Successful!");
+
+    window.location.href = "login.html";
+}
+</script>
+</body>
+</html>

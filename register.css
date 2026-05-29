@@ -1,0 +1,125 @@
+/* PROFILE PAGE */
+
+.profile-container{
+    width:1440px;
+    margin:0 auto;
+    background:#efefef;
+    padding:100px 0 70px;
+}
+
+.login-card{
+    width:1024px;
+    height:404px;
+    margin:0 auto;
+    background:#fff;
+    box-shadow:4px 8px 12px rgba(56,53,53,.8);
+    padding:40px 35px;
+}
+
+.login-card h2{
+    font-size:20px;
+    font-weight:600;
+    color:#000;
+    margin-bottom:20px;
+}
+
+.login-card hr{
+    border:none;
+    border-top:1px solid #bcb4b4;
+    margin-bottom:28px;
+}
+
+.login-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+/* LEFT BOX */
+
+.otp-box{
+    width:524px;
+    height:208px;
+    background:rgba(217,217,217,.74);
+    border:1px solid #bcb4b4;
+    border-radius:5px;
+    padding:48px 30px;
+}
+
+.otp-box label{
+    display:block;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:22px;
+}
+
+.otp-row{
+    display:flex;
+    gap:28px;
+}
+
+.otp-row input{
+    width:214px;
+    height:48px;
+    border:1px solid #8b8282;
+    border-radius:5px;
+    padding:0 20px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.otp-row input::placeholder{
+    color:#8b8282;
+}
+
+.otp-btn{
+    width:214px;
+    height:48px;
+    background:#BE1010;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* RIGHT SIDE */
+
+.register-section{
+    width:300px;
+    margin-top:10px;
+}
+
+.register-section h3{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#000;
+}
+
+.register-section ul{
+    list-style:none;
+    padding:0;
+}
+
+.register-section li{
+    font-size:20px;
+    margin-bottom:20px;
+    color:#000;
+    line-height:24px;
+}
+
+.register-btn{
+    width:214px;
+    height:48px;
+    background:#BE1010;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    margin-top:10px;
+    margin-left:35px;
+}

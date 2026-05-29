@@ -1,0 +1,102 @@
+.profile-container{
+    width:1440px;
+    margin:0 auto;
+    padding:37px 0 70px;
+    background:#EFEFEF;
+}
+
+.profile-container h1{
+    font-size:40px;
+    font-weight:700;
+    color:#000;
+    margin-left:290px;
+    margin-bottom:40px;
+}
+
+.profile-container h3{
+    font-size:20px;
+    font-weight:700;
+    color:#000;
+    margin-left:225px;
+    margin-bottom:15px;
+}
+
+.description{
+    width:960px;
+    font-size:16px;
+    line-height:28px;
+    color:#000;
+    margin-left:225px;
+    margin-bottom:35px;
+}
+
+.profile-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.profile-form{
+    width:418px;
+    margin-left:225px;
+}
+
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box label{
+    display:block;
+    font-size:20px;
+    color:#000;
+    margin-bottom:8px;
+}
+
+.input-box input{
+    width:412px;
+    height:40px;
+    border:none;
+    border-bottom:1px solid #000;
+    background:transparent;
+    outline:none;
+    font-size:18px;
+}
+
+.verify-btn{
+    width:418px;
+    height:52px;
+    background:#BE1010;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin:25px 0 20px;
+}
+
+.create-btn{
+    width:418px;
+    height:52px;
+    background:#BE1010;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin-top:35px;
+}
+
+.image-section{
+    width:650px;
+    margin-right:120px;
+    margin-top:110px;
+}
+
+.image-section img{
+    width:100%;
+    max-width:650px;
+    height:auto;
+    display:block;
+}

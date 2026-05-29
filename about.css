@@ -1,0 +1,100 @@
+.about-section{
+    width:100%;
+    background:url("images/background.jpg") center center/cover no-repeat;
+    background-attachment:fixed;
+    position:relative;
+}
+
+.overlay{
+    width:100%;
+    background:rgba(59,59,61,0.75);
+    padding:50px 70px;
+}
+
+/* Heading */
+.about-section h1{
+    color:#fff;
+    font: size 36px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+.about-section h2{
+    color:#fff;
+    font: size 20px;
+    font-weight:400;
+    margin-bottom:25px;
+    line-height:20px;
+}
+
+.line{
+    width:100%;
+    height:1px;
+    background:#fff;
+    opacity:0.8;
+    margin-bottom:30px;
+}
+
+/* Content Box */
+.content-box{
+    width:100%;
+    background:rgba(59,59,61,0.55);
+    border:1px solid rgba(255,255,255,0.8);
+    border-radius:15px;
+    padding:30px;
+    margin-bottom:35px;
+}
+
+.content-box p{
+    color:#fff;
+    font-size:20px;
+    line-height:23px;
+    margin-bottom:15px;
+}
+
+.buttons{
+    display:flex;
+    gap:56px;
+    margin-top:30px;
+    margin-bottom: 20px;
+}
+
+.donate-btn,
+.register-btn{
+    width:215px;
+    height:56px;
+    background:#BE1010;
+    border-radius:5px;
+    color:#fff;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.donate-btn img,
+.register-btn img{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+}
+
+/* Benefits Section */
+.benefits{
+    background:rgba(7,44,3,0.55);
+    margin-left:-70px;
+    margin-right:-70px;
+    padding:50px 70px;
+}
+
+/* Before Donate */
+.before-donate{
+    background:rgba(44,7,7,0.75);
+    margin-left:-70px;
+    margin-right:-70px;
+    padding:50px 70px;
+}
+
+ 

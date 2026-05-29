@@ -1,0 +1,101 @@
+/* LOGIN SECTION */
+
+.login-section{
+    width:100%;
+    background:#ffffff;
+    padding:60px 0;
+}
+
+.login-title{
+    text-align:center;
+    font-size:40px;
+    font-weight:700;
+    color:#000;
+    margin-bottom:80px;
+}
+
+.login-wrapper{
+    width:1100px;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* LEFT */
+
+.login-form{
+    width:420px;
+}
+
+.login-form label{
+    display:block;
+    font-size:20px;
+    color:#000;
+    margin-bottom:15px;
+}
+
+.login-form input{
+    width:412px;
+    height:40px;
+    border:none;
+    border-bottom:1px solid #000;
+    margin-bottom:35px;
+    outline:none;
+    font-size:18px;
+}
+
+.forgot-password{
+    font-size:20px;
+    color:#BE1010;
+    margin-bottom:25px;
+    cursor:pointer;
+}
+
+.login-btn{
+    width:418px;
+    height:52px;
+    border:none;
+    background:#BE1010;
+    border-radius:5px;
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.create-text{
+    width:456px;
+    margin-top:60px;
+    text-align:center;
+    font-size:20px;
+    line-height:34px;
+    color:#000;
+}
+
+.create-btn{
+    width:418px;
+    height:52px;
+    margin-top:20px;
+    border:none;
+    background:#227E16;
+    border-radius:5px;
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.login-image{
+    width:700px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-image img{
+    width:754px;
+    max-width:100%;
+    height:auto;
+    display:block;
+}

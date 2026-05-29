@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Donation</title>
+
+  <link rel="stylesheet" href="index.css" >
+  <link rel="stylesheet" href="blood.css" >
+
+</head>
+
+<body>
+
+ <!-- NAVBAR -->
+<div class="container">
+  <div class="nav">
+
+    <div class="nav-left">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blood.html">Looking for Blood</a></li>
+            <li><a href="organ.html">Organ Donation</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+
+    </div>
+
+    <div class="nav-right">
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button class="search-btn">
+            <img src="images/search.png" alt="Search">
+        </button>
+    </div>
+
+    <button class="profile-btn" onclick="window.location.href='login.html'">
+        <img src="images/profile.png" alt="Profile">
+    </button>
+
+</div>
+
+</div>
+
+ <!-- Hero Section -->
+    <section class="shero">
+        <div class="shero-content">
+            <h1>ALL <br>
+                 ABOUT 
+                 <br> BLOOD</h1>
+            <button id ="eligibleBtn" class="eligible-btn">
+                Am I Eligible?</button>
+        </div>
+    </section>
+
+    <div id="eligibilityPopup" class="popup">
+
+    <span class="close-btn">&times;</span>
+
+    <h3>How old are you?</h3>
+
+    <div class="age-buttons">
+        <button>Under 16</button>
+        <button>16-24 Years</button>
+        <button class="active">24-70 Years</button>
+        <button>Over 71 Years</button>
+    </div>
+
+    <p>
+        To donate plasma you must weigh 50 kg or more and be
+        150 cm or taller. To check if you can donate blood
+        click the button below.
+    </p>
+
+</div>
+
+ <!-- Intro Section -->
+   <section class="intro-section">
+        <div class="intro-content">
+            The need for blood is constant, and because there's no 
+            substitute for blood, New Zealand relies on the generosity 
+            of everyday heroes like you to make sure there's enough available
+            for those who need it.
+        </div>
+    </section>
+
+<!-- Blood Components -->
+    <section class="blood-components">
+    <!-- Left Image -->
+        <div class="blood-image">
+            <img src="images/content-2.jpg" alt="Blood Donation">
+        </div>
+
+    <!-- Right Side Cards -->
+    <div class="blood-info">
+
+        <div class="info-box">
+            <h3>Red Blood Cells</h3>
+            <p>
+                Red Blood Cells Carry Oxygen Through The Body.
+                <br><br>
+                Red Blood Cells Must Be Transfused Within 35 Days.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>White Blood Cells</h3>
+            <p>
+                White Blood Cells Help Defend The Body From Disease And Foreign Matter.
+                <br><br>
+                White Blood Cells Last 24 Hours.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>Platelets</h3>
+            <p>
+                Platelets Have Unique Blood Clotting Properties.
+                <br><br>
+                Platelets Must Be Transfused Within 7 Days.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>Plasma</h3>
+            <p>
+                Plasma Makes Up Over Half The Volume Of Blood And Is Packed Full Of Proteins And Antibodies.
+                <br>
+                Plasma Can Be Frozen For Up To 2 Years Or Made Into 11 Lifesaving Products.
+            </p>
+        </div>
+        </div>
+    </section>
+
+    <section class="blood-group">
+
+    <!-- Left Side -->
+    <div class="group-image">
+        <img src="images/content-3.png" alt="Blood Group Chart">
+    </div>
+
+    <!-- Right Side -->
+    <div class="group-content">
+        <h2>Why Your Blood Group Is Important</h2>
+
+        <p>
+            Did you know we have two main blood group systems which help
+            decide who gets your blood? The ABO system and the Rh(D) type.
+        </p>
+
+        <p>
+            These two systems create the eight commonly known blood types:
+            A+, A-, B+, B-, O+, O-, AB+, AB-.
+        </p>
+
+        <p>
+            Knowing the right blood type to give a patient can prevent
+            complications following a blood transfusion.
+        </p>
+
+        <p>
+            Do you know what blood type you are? Check out the 
+            Givers/Receivers chart to see who you're compatible with.
+        </p>
+    </div>
+
+
+</section>
+
+   <section class="blood-type">
+
+    <h2>What's My Type?</h2>
+
+    <p>
+        Your blood type is inherited from your biological parents, 
+        similar to how your hair and eye colour are determined.
+         It all comes down to genetics! 
+    </p>
+
+    <p>
+        <strong>ABO Blood Group System </strong><br>
+        A and B genes, within the ABO system, are co-dominant, 
+        meaning that they will be expressed wherever the gene is present.  
+        However, the O gene will only be expressed in the absence of an A or B gene. 
+    </p>
+
+    <p>
+        <strong>Rh(D) Blood Group System</strong> <br>The Rh(D) gene is also dominant
+         and will be expressed if inherited from either parent. 
+         If you do not carry the Rh(D) gene you will be Rh(D) negative. 
+    </p>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+      <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Looking For Blood</a>
+            <a href="#">Blood Availability</a>
+            <a href="#">Blood Bank Directory</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+            <h3>Services</h3>
+
+            <a href="#">Want To Donate Blood</a>
+            <a href="#">Blood Donation Camps</a>
+            <a href="#">Donor Login</a>
+            <a href="#">About Blood Donation</a>
+            <a href="#">Register VBD Camp</a>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-box">
+            <h3>Other Links</h3>
+
+            <a href="#">Blood Bank Login</a>
+            <a href="#">Add Your Blood Bank</a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-box contact-box">
+
+            <h3>Contact Info</h3>
+
+            <div class="contact-item">
+                <img src="images/location.png" alt="">
+                <p>
+                    8-2-686/DR/9, Banjara Hills,
+                    Hyderabad, Telangana 500034
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/phone.png" alt="">
+                <p>+91-869-011-0011</p>
+            </div>
+
+            <div class="contact-item">
+                <img src="images/mail.png" alt="">
+                <p>bookingorgans@gmail.com</p>
+            </div>
+
+        </div>
+
+   </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        <p class="copyright">
+            © 2008–2025 Organs Booking Service. All Rights Reserved
+        </p>
+
+        <div class="social-icons">
+            <img src="images/insta.png" alt="">
+            <img src="images/twitter.png" alt="">
+            <img src="images/x.png" alt="">
+            <img src="images/fb.png" alt="">
+        </div>
+
+    </div>
+
+</footer>
+</div>
+
+<script>
+
+const btn = document.getElementById("eligibleBtn");
+const popup = document.getElementById("eligibilityPopup");
+const closeBtn = document.querySelector(".close-btn");
+
+btn.addEventListener("click", function(){
+    popup.style.display = "block";
+});
+
+closeBtn.addEventListener("click", function(){
+    popup.style.display = "none";
+});
+
+document.addEventListener("click", function(event){
+
+    if(
+        !popup.contains(event.target) &&
+        event.target !== btn
+    ){
+        popup.style.display = "none";
+    }
+
+});
+
+</script>
+</body>
+</html>
